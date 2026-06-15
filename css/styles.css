@@ -1,0 +1,66 @@
+:root {
+    --bg-color-dark: #444;
+    --bg-color-light: #555;
+    --bg-color-button: #ccc;
+    --bg-color-button-hover: #da0;
+    --text-color-light: #bbb;
+    --text-color-medium: #222;
+    --text-color-dark: #000;
+}
+
+html {
+    font-size: 1.2em;
+}
+
+header, footer {
+    display: flex;
+    width: 80vw;
+    height: 15vh;
+    min-height: 100px;
+    max-width: 1000px;
+    margin: 6px auto;
+    background-color: var(--bg-color-dark);
+}
+
+h1 {
+    margin: 5vh auto;
+}
+
+body {
+
+    font-family: Helvetica, Arial, sans-serif;
+    color: var(--text-color-light);
+    background-color: var(--bg-color-light);
+    margin: 0;
+}
+
+.calendarBox {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    width: 80vw;
+    max-width: 1000px;
+    margin: 6px auto;
+}
+
+.dateBox:hover {
+    border: 1px solid black;
+}
+
+.button {
+    display: inline-block;
+    font-family: Helvetica, Arial, sans-serif;
+    color: var(--text-color-medium);
+    background-color: var(--bg-color-button);
+    border: 1px solid var(--text-color-dark);
+    border-radius: 5%;
+    padding: 6px 12px;
+    height: 1.2rem;
+    margin: 9vh 1vw 4vh;
+}
+
+.button:hover {
+    color: var(--text-color-dark);
+    background-color: var(--bg-color-button-hover);
+    transform: translate(0, -2px);
+    box-shadow: var(--text-color-medium) 2px 2px 2px 3px;
+}
