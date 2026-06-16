@@ -11,7 +11,9 @@
         <header>
             <a href="menu.php" class="button">Menu</a>
             <h1>Month</h1>
-            <a href="newEntry.php" class="button">New Entry</a>
+            <div class="right_side_buttons">
+                <a href="newEntry.php" class="button">New Entry</a>
+            </div>
         </header>
 
         <main>
@@ -31,8 +33,10 @@
         <footer>
             <a href="" class="button">Switch View</a>
             <h2>Year</h2>
-            <a href="" class="button">&lt</a>
-            <a href="" class="button">&gt</a>
+            <div class="next_buttons right_side_buttons">
+                <a href="" class="button">&gt</a>
+                <a href="" class="button">&lt</a>
+            </div>
         </footer>
     </body>
 </html>

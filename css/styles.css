@@ -1,6 +1,7 @@
 :root {
-    --bg-color-dark: #444;
-    --bg-color-light: #555;
+    --bg-color-dark: #333;
+    --bg-color-medium: #444;
+    --bg-color-light: #888;
     --bg-color-button: #ccc;
     --bg-color-button-hover: #da0;
     --text-color-light: #bbb;
@@ -13,7 +14,8 @@ html {
 }
 
 header, footer {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
     width: 80vw;
     height: 15vh;
     min-height: 100px;
@@ -22,7 +24,7 @@ header, footer {
     background-color: var(--bg-color-dark);
 }
 
-h1 {
+h1, h2 {
     margin: 5vh auto;
 }
 
@@ -30,7 +32,7 @@ body {
 
     font-family: Helvetica, Arial, sans-serif;
     color: var(--text-color-light);
-    background-color: var(--bg-color-light);
+    background-color: var(--bg-color-medium);
     margin: 0;
 }
 
@@ -42,25 +44,46 @@ body {
     margin: 6px auto;
 }
 
+.dateBox {
+    height: 10vh;
+    background-color: var(--bg-color-light);
+    color: var(--text-color-dark);
+    border-radius: 5%;
+    border: 1px solid var(--bg-color-dark);
+    margin: 1px;
+}
+
 .dateBox:hover {
-    border: 1px solid black;
+    transform: translate(0, -2px);
+    box-shadow: var(--bg-color-button-hover) 1px 10px 20px 10px;
+    border: 1px solid var(--bg-color-light);
 }
 
 .button {
     display: inline-block;
     font-family: Helvetica, Arial, sans-serif;
+    font-size: 0.8em;
+    text-decoration: none;
+    text-align: center;
     color: var(--text-color-medium);
     background-color: var(--bg-color-button);
     border: 1px solid var(--text-color-dark);
     border-radius: 5%;
     padding: 6px 12px;
-    height: 1.2rem;
+    height: 1rem;
+    width: max-content;
     margin: 9vh 1vw 4vh;
+}
+
+.right_side_buttons {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row-reverse;
 }
 
 .button:hover {
     color: var(--text-color-dark);
     background-color: var(--bg-color-button-hover);
     transform: translate(0, -2px);
-    box-shadow: var(--text-color-medium) 2px 2px 2px 3px;
+    box-shadow: var(--text-color-medium) 1px 10px 20px 10px;
 }
