@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="end">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/styles.css">
+        <title>New Calendar Entry</title>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="button">Back</a>
+            <h1>New Entry</h1>
+        </header>
+        <main>
+            <form action="" method="" class="entry-form">
+                <label for="entry-title">Entry Titel*: </label>
+                <input type="text" name="entry-title" id="entry-title" maxlength="50" required>
+
+                <label for="start-date">Date*: </label>
+                <input type="date" name="start-date" id="start-date" required>
+
+                <label for="start-time">Time: </label>
+                <input type="time" name="start-time" id="start-time">
+
+                <label for="reminder">Set Reminder: </label>
+                <input type="checkbox" name="reminder" id="reminder">
+
+                <label for="reminder-datetime">Remind me at: </label>
+                <input type="date" name="reminder-datetime" id="reminder-datetime">
+
+                <label for="repeat">Set Repeat: </label>
+                <input type="checkbox" name="repeat" id="repeat">
+
+                <label for="repeat-interval">Repeat every: </label>
+                <input type="number" name="repeat-interval" id="repeat-interval-number">
+                <div></div>
+                <select name="repeat-interval" id="repeat-interval-unit">
+                    <option value="years">Years</option>
+                    <option value="months">Months</option>
+                    <option value="weeks">Weeks</option>
+                    <option value="hours">Hours</option>
+                    <option value="minutes">Minutes</option>
+                </select>
+                <button type="submit" class="button" id="submit-entry-button">Submit</button>
+            </form>
+        </main>
+    </body>
+</html>

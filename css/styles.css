@@ -17,15 +17,32 @@ header, footer {
     display: grid;
     grid-template-columns: 1fr 4fr 1fr;
     width: 80vw;
+    max-width: 1000px;
     height: 15vh;
     min-height: 100px;
-    max-width: 1000px;
     margin: 6px auto;
     background-color: var(--bg-color-dark);
 }
 
+form {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 80vw;
+    max-width: 1000px;
+    margin: 1vh auto;
+}
+
+form label, form input, form select, form button {
+    margin: 0.6vh 0;
+}
+
+input[type="checkbox"] {
+    margin-right: 100%;
+}
+
 h1, h2 {
     margin: 5vh auto;
+    text-align: center;
 }
 
 body {
@@ -61,6 +78,8 @@ body {
 
 .button {
     display: inline-block;
+    box-sizing: content-box;
+    line-height: 1rem;
     font-family: Helvetica, Arial, sans-serif;
     font-size: 0.8em;
     text-decoration: none;
@@ -85,5 +104,10 @@ body {
     color: var(--text-color-dark);
     background-color: var(--bg-color-button-hover);
     transform: translate(0, -2px);
-    box-shadow: var(--text-color-medium) 1px 10px 20px 10px;
+    box-shadow: var(--text-color-medium) 1px 5px 10px 5px;
+}
+
+.button:focus {
+    transform: translate(0, -2px);
+    box-shadow: var(--bg-color-button-hover) 1px 5px 10px 5px;
 }
